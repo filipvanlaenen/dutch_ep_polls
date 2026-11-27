@@ -9,10 +9,10 @@ The table below lists the polls on which the average is based. They are the most
 | Period     | Polling firm/Commissioner(s) | PvdD | SP | GL | PRO | Volt | PvdA | PRO | D66 | VVD | CDA | CU | 50+ | BBB | NSC | SGP | JA21 | PVV | FvD | BVNL | B1 | CO | DNA | DENK | PvdT | PP | P2029 | Spl |
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 6 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
-| N/A | Poll Average | 2–5% <br> 0–1 | 2–4% <br> 0–1 | N/A <br> N/A | 8–12% <br> 3–4 | 2–4% <br> 0 | N/A <br> N/A | 8–12% <br> 3–4 | 8–11% <br> 3–4 | 8–12% <br> 3–5 | 7–11% <br> 3–4 | 2–4% <br> 0–1 | 3–5% <br> 0–2 | 0–2% <br> 0 | N/A <br> N/A | 2–3% <br> 0–1 | 9–13% <br> 3–5 | 11–15% <br> 4–6 | 6–10% <br> 2–4 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0% <br> 0 | 1–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
-| [13 November 2026](2026-11-13-Peilnl.html) | Peil.nl | 3–4% <br> 0–1 | 3–4% <br> 1 | N/A <br> N/A | 10–12% <br> 4 | 2–3% <br> 0 | N/A <br> N/A | 10–12% <br> 4 | 8–10% <br> 3 | 8–10% <br> 3 | 7–9% <br> 3 | 2–3% <br> 0 | 3–4% <br> 1 | 0–1% <br> 0 | N/A <br> N/A | 2–3% <br> 0 | 10–12% <br> 4 | 13–15% <br> 5 | 6–8% <br> 2–3 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
-| [23–26 October 2026](2026-10-26-Verian.html) | Verian <br> EenVandaag | 2–4% <br> 0–1 | 2–4% <br> 0–1 | N/A <br> N/A | 8–11% <br> 3–4 | 2–4% <br> 0–1 | N/A <br> N/A | 8–11% <br> 2–4 | 8–11% <br> 3–4 | 9–12% <br> 3–5 | 8–11% <br> 3–4 | 2–4% <br> 0–1 | 3–5% <br> 0–2 | 1–2% <br> 0 | N/A <br> N/A | 2–3% <br> 0 | 9–12% <br> 3–5 | 12–15% <br> 4–6 | 7–10% <br> 3–4 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
-| [12–14 October 2026](2026-10-14-IpsosIO.html) | Ipsos I&O <br> Café Kockelmann | 4–6% <br> 1 | 3–4% <br> 0–1 | N/A <br> N/A | 8–11% <br> 3–4 | 1–3% <br> 0 | N/A <br> N/A | 8–11% <br> 3–4 | 9–12% <br> 3–4 | 9–11% <br> 3–4 | 7–10% <br> 3 | 2–4% <br> 0–1 | 3–4% <br> 0–1 | 1–2% <br> 0 | N/A <br> N/A | 2–3% <br> 0–1 | 11–14% <br> 4–5 | 10–13% <br> 4–6 | 6–8% <br> 2–3 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–1% <br> 0 | 1–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
+| N/A | Poll Average | 2–4% <br> 0–1 | 2–4% <br> 0–1 | N/A <br> N/A | 8–11% <br> 3–4 | 2–3% <br> 0 | N/A <br> N/A | 8–11% <br> 3–4 | 8–12% <br> 3–4 | 7–11% <br> 2–4 | 8–11% <br> 3–4 | 2–4% <br> 0–1 | 3–6% <br> 0–2 | 0–2% <br> 0 | N/A <br> N/A | 2–4% <br> 0–1 | 10–14% <br> 4–6 | 11–16% <br> 4–5 | 6–9% <br> 2–3 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0% <br> 0 | 1–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
+| [20–23 November 2026](2026-11-23-Verian.html) | Verian <br> EenVandaag | 2–4% <br> 0 | 2–4% <br> 0 | N/A <br> N/A | 8–11% <br> 3–4 | 1–3% <br> 0 | N/A <br> N/A | 8–11% <br> 3–4 | 8–12% <br> 3–4 | 8–11% <br> 3–4 | 8–11% <br> 3–4 | 2–4% <br> 0–1 | 4–6% <br> 1–2 | 1–2% <br> 0 | N/A <br> N/A | 2–4% <br> 0 | 9–12% <br> 4 | 12–16% <br> 5–6 | 6–9% <br> 2–3 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
+| [17–18 November 2026](2026-11-18-Peilnl.html) | Peil.nl | 3–4% <br> 1 | 3–4% <br> 0–1 | N/A <br> N/A | 9–11% <br> 4 | 2–3% <br> 0 | N/A <br> N/A | 9–11% <br> 4 | 8–10% <br> 3 | 7–9% <br> 2–3 | 8–10% <br> 3 | 2–3% <br> 0 | 3–4% <br> 1 | 0–1% <br> 0 | N/A <br> N/A | 2–3% <br> 0–1 | 11–13% <br> 4–5 | 13–16% <br> 5 | 6–8% <br> 2–3 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
+| [17–18 November 2026](2026-11-18-IpsosIO.html) | Ipsos I&O <br> Café Kockelmann | 2–4% <br> 0–1 | 2–4% <br> 0–1 | N/A <br> N/A | 8–11% <br> 3–4 | 2–3% <br> 0 | N/A <br> N/A | 8–11% <br> 3–4 | 9–12% <br> 3–4 | 7–10% <br> 3–4 | 8–11% <br> 3–4 | 2–3% <br> 0–1 | 3–4% <br> 0–1 | 1–2% <br> 0 | N/A <br> N/A | 2–4% <br> 0–1 | 11–14% <br> 4–6 | 11–14% <br> 4–5 | 6–9% <br> 2–3 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0% <br> 0 | 1–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
 | 6 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
 
 Only polls for which at least the sample size has been published are included in the table above.
@@ -58,29 +58,29 @@ Only polls for which at least the sample size has been published are included in
 
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| <a href="#partij-voor-de-dieren-(gue/ngl)">Partij voor de Dieren (GUE/NGL)</a> | 0.0% | 3.5% | 2.8–4.7% |2.6–5.0% | 2.4–5.2% | 2.1–5.6% |
-| <a href="#socialistische-partij-(gue/ngl)">Socialistische Partij (GUE/NGL)</a> | 0.0% | 3.4% | 2.8–4.0% |2.7–4.1% | 2.5–4.3% | 2.3–4.7% |
+| <a href="#partij-voor-de-dieren-(gue/ngl)">Partij voor de Dieren (GUE/NGL)</a> | 0.0% | 3.1% | 2.4–3.7% |2.2–3.8% | 2.1–4.0% | 1.8–4.3% |
+| <a href="#socialistische-partij-(gue/ngl)">Socialistische Partij (GUE/NGL)</a> | 0.0% | 3.1% | 2.4–3.7% |2.2–3.8% | 2.1–4.0% | 1.8–4.3% |
 | <a href="#groenlinks-(greens/efa)">GroenLinks (Greens/EFA)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#progressief-nederland-(greens/efa)">Progressief Nederland (Greens/EFA)</a> | 0.0% | 9.6% | 8.4–11.0% |8.1–11.3% | 7.8–11.5% | 7.4–11.9% |
-| <a href="#volt-europa-(greens/efa)">Volt Europa (Greens/EFA)</a> | 0.0% | 2.5% | 1.7–3.2% |1.6–3.4% | 1.5–3.6% | 1.3–4.0% |
+| <a href="#progressief-nederland-(greens/efa)">Progressief Nederland (Greens/EFA)</a> | 0.0% | 9.8% | 8.6–10.8% |8.4–11.1% | 8.1–11.3% | 7.7–11.8% |
+| <a href="#volt-europa-(greens/efa)">Volt Europa (Greens/EFA)</a> | 0.0% | 2.4% | 1.8–2.9% |1.7–3.1% | 1.5–3.2% | 1.3–3.5% |
 | <a href="#partij-van-de-arbeid-(s&d)">Partij van de Arbeid (S&D)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#progressief-nederland-(s&d)">Progressief Nederland (S&D)</a> | 0.0% | 9.6% | 8.4–11.0% |8.1–11.3% | 7.8–11.5% | 7.4–11.9% |
-| <a href="#democraten-66-(re)">Democraten 66 (RE)</a> | 0.0% | 9.6% | 8.7–10.7% |8.5–11.0% | 8.2–11.3% | 7.8–11.8% |
-| <a href="#volkspartij-voor-vrijheid-en-democratie-(re)">Volkspartij voor Vrijheid en Democratie (RE)</a> | 0.0% | 9.8% | 8.9–11.0% |8.7–11.3% | 8.5–11.7% | 8.1–12.3% |
-| <a href="#christen-democratisch-appèl-(epp)">Christen-Democratisch Appèl (EPP)</a> | 0.0% | 8.5% | 7.6–9.8% |7.4–10.2% | 7.2–10.6% | 6.8–11.2% |
-| <a href="#christenunie-(epp)">ChristenUnie (EPP)</a> | 0.0% | 2.9% | 1.9–3.7% |1.8–3.9% | 1.7–4.1% | 1.5–4.4% |
-| <a href="#50plus-(epp)">50Plus (EPP)</a> | 0.0% | 3.5% | 3.0–4.2% |2.9–4.5% | 2.7–4.7% | 2.5–5.1% |
-| <a href="#boerburgerbeweging-(epp)">BoerBurgerBeweging (EPP)</a> | 0.0% | 1.0% | 0.6–1.6% |0.5–1.8% | 0.5–1.9% | 0.4–2.2% |
+| <a href="#progressief-nederland-(s&d)">Progressief Nederland (S&D)</a> | 0.0% | 9.8% | 8.6–10.8% |8.4–11.1% | 8.1–11.3% | 7.7–11.8% |
+| <a href="#democraten-66-(re)">Democraten 66 (RE)</a> | 0.0% | 9.9% | 8.9–11.0% |8.7–11.3% | 8.5–11.6% | 8.1–12.2% |
+| <a href="#volkspartij-voor-vrijheid-en-democratie-(re)">Volkspartij voor Vrijheid en Democratie (RE)</a> | 0.0% | 8.5% | 7.6–9.8% |7.4–10.2% | 7.2–10.6% | 6.9–11.2% |
+| <a href="#christen-democratisch-appèl-(epp)">Christen-Democratisch Appèl (EPP)</a> | 0.0% | 9.2% | 8.3–10.2% |8.0–10.6% | 7.8–10.8% | 7.5–11.4% |
+| <a href="#christenunie-(epp)">ChristenUnie (EPP)</a> | 0.0% | 2.4% | 1.9–3.1% |1.8–3.3% | 1.7–3.5% | 1.5–3.8% |
+| <a href="#50plus-(epp)">50Plus (EPP)</a> | 0.0% | 3.6% | 3.0–5.1% |2.9–5.4% | 2.8–5.6% | 2.6–6.1% |
+| <a href="#boerburgerbeweging-(epp)">BoerBurgerBeweging (EPP)</a> | 0.0% | 1.3% | 0.6–1.8% |0.5–1.9% | 0.5–2.0% | 0.4–2.3% |
 | <a href="#nieuw-sociaal-contract-(epp)">Nieuw Sociaal Contract (EPP)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#staatkundig-gereformeerde-partij-(ecr)">Staatkundig Gereformeerde Partij (ECR)</a> | 0.0% | 2.6% | 2.1–3.1% |1.9–3.2% | 1.8–3.4% | 1.6–3.7% |
-| <a href="#juiste-antwoord-2021-(ecr)">Juiste Antwoord 2021 (ECR)</a> | 0.0% | 11.0% | 9.8–12.5% |9.5–12.9% | 9.2–13.2% | 8.7–13.8% |
-| <a href="#partij-voor-de-vrijheid-(pfe)">Partij voor de Vrijheid (PfE)</a> | 0.0% | 13.2% | 11.3–14.6% |11.0–14.9% | 10.7–15.1% | 10.1–15.7% |
-| <a href="#forum-voor-democratie-(esn)">Forum voor Democratie (ESN)</a> | 0.0% | 7.6% | 6.7–9.3% |6.4–9.7% | 6.2–10.0% | 5.8–10.6% |
+| <a href="#staatkundig-gereformeerde-partij-(ecr)">Staatkundig Gereformeerde Partij (ECR)</a> | 0.0% | 2.7% | 2.3–3.3% |2.2–3.4% | 2.0–3.6% | 1.8–3.9% |
+| <a href="#juiste-antwoord-2021-(ecr)">Juiste Antwoord 2021 (ECR)</a> | 0.0% | 11.9% | 10.2–13.1% |9.8–13.5% | 9.5–13.8% | 8.9–14.3% |
+| <a href="#partij-voor-de-vrijheid-(pfe)">Partij voor de Vrijheid (PfE)</a> | 0.0% | 13.9% | 12.1–15.2% |11.7–15.5% | 11.4–15.8% | 10.9–16.4% |
+| <a href="#forum-voor-democratie-(esn)">Forum voor Democratie (ESN)</a> | 0.0% | 7.1% | 6.3–8.1% |6.1–8.4% | 6.0–8.6% | 5.7–9.1% |
 | <a href="#belang-van-nederland-(*)">Belang van Nederland (*)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#bij1-(*)">Bij1 (*)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#code-oranje-(*)">Code Oranje (*)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#de-nederlandse-alliantie-(*)">De Nederlandse Alliantie (*)</a> | 0.0% | 0.2% | 0.1–0.4% |0.1–0.4% | 0.1–0.5% | 0.0–0.6% |
-| <a href="#denk-(*)">DENK (*)</a> | 0.0% | 1.8% | 1.1–2.3% |0.9–2.4% | 0.8–2.5% | 0.7–2.8% |
+| <a href="#de-nederlandse-alliantie-(*)">De Nederlandse Alliantie (*)</a> | 0.0% | 0.0% | 0.0–0.1% |0.0–0.2% | 0.0–0.2% | 0.0–0.3% |
+| <a href="#denk-(*)">DENK (*)</a> | 0.0% | 1.8% | 1.2–2.3% |1.1–2.4% | 1.0–2.5% | 0.8–2.8% |
 | <a href="#partij-voor-de-toekomst-(*)">Partij voor de Toekomst (*)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#piratenpartij-(*)">Piratenpartij (*)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#project-2029-(*)">Project 2029 (*)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
@@ -94,12 +94,13 @@ Only polls for which at least the sample size has been published are included in
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 0.6% | 100% |  |
-| 2.5–3.5% | 52% | 99.4% |  |
-| 3.5–4.5% | 43% | 47% | Median |
-| 4.5–5.5% | 4% | 4% |  |
-| 5.5–6.5% | 0.1% | 0.1% |  |
-| 6.5–7.5% | 0% | 0% |  |
+| 1.5–2.5% | 0.5% | 100% |  |
+| 2.5–3.5% | 45% | 99.5% |  |
+| 3.5–4.5% | 34% | 55% | Median |
+| 4.5–5.5% | 18% | 21% |  |
+| 5.5–6.5% | 3% | 3% |  |
+| 6.5–7.5% | 0.1% | 0.1% |  |
+| 7.5–8.5% | 0% | 0% |  |
 
 ### Juiste Antwoord 2021 (ECR)
 
@@ -115,14 +116,14 @@ Only polls for which at least the sample size has been published are included in
 | 4.5–5.5% | 0% | 100% |  |
 | 5.5–6.5% | 0% | 100% |  |
 | 6.5–7.5% | 0% | 100% |  |
-| 7.5–8.5% | 0.3% | 100% |  |
-| 8.5–9.5% | 5% | 99.7% |  |
-| 9.5–10.5% | 28% | 95% |  |
-| 10.5–11.5% | 37% | 67% | Median |
-| 11.5–12.5% | 21% | 30% |  |
-| 12.5–13.5% | 8% | 9% |  |
-| 13.5–14.5% | 1.1% | 1.1% |  |
-| 14.5–15.5% | 0% | 0% |  |
+| 7.5–8.5% | 0.2% | 100% |  |
+| 8.5–9.5% | 3% | 99.8% |  |
+| 9.5–10.5% | 12% | 97% |  |
+| 10.5–11.5% | 23% | 85% |  |
+| 11.5–12.5% | 37% | 62% | Median |
+| 12.5–13.5% | 20% | 24% |  |
+| 13.5–14.5% | 4% | 4% |  |
+| 14.5–15.5% | 0.2% | 0.2% |  |
 | 15.5–16.5% | 0% | 0% |  |
 
 ### DENK (*)
@@ -131,9 +132,9 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 0.1% | 100% | Last Result |
-| 0.5–1.5% | 33% | 99.9% |  |
-| 1.5–2.5% | 65% | 67% | Median |
+| 0.0–0.5% | 0% | 100% | Last Result |
+| 0.5–1.5% | 27% | 100% |  |
+| 1.5–2.5% | 70% | 73% | Median |
 | 2.5–3.5% | 2% | 2% |  |
 | 3.5–4.5% | 0% | 0% |  |
 
@@ -143,10 +144,11 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 6% | 100% | Last Result |
-| 0.5–1.5% | 80% | 94% | Median |
-| 1.5–2.5% | 13% | 13% |  |
-| 2.5–3.5% | 0% | 0% |  |
+| 0.0–0.5% | 5% | 100% | Last Result |
+| 0.5–1.5% | 70% | 95% | Median |
+| 1.5–2.5% | 25% | 25% |  |
+| 2.5–3.5% | 0.1% | 0.1% |  |
+| 3.5–4.5% | 0% | 0% |  |
 
 ### Partij voor de Dieren (GUE/NGL)
 
@@ -156,12 +158,11 @@ Only polls for which at least the sample size has been published are included in
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 4% | 100% |  |
-| 2.5–3.5% | 48% | 96% |  |
-| 3.5–4.5% | 33% | 48% | Median |
-| 4.5–5.5% | 13% | 14% |  |
-| 5.5–6.5% | 0.7% | 0.7% |  |
-| 6.5–7.5% | 0% | 0% |  |
+| 1.5–2.5% | 13% | 100% |  |
+| 2.5–3.5% | 69% | 87% | Median |
+| 3.5–4.5% | 17% | 18% |  |
+| 4.5–5.5% | 0.1% | 0.1% |  |
+| 5.5–6.5% | 0% | 0% |  |
 
 ### Partij voor de Vrijheid (PfE)
 
@@ -179,14 +180,15 @@ Only polls for which at least the sample size has been published are included in
 | 6.5–7.5% | 0% | 100% |  |
 | 7.5–8.5% | 0% | 100% |  |
 | 8.5–9.5% | 0% | 100% |  |
-| 9.5–10.5% | 2% | 100% |  |
-| 10.5–11.5% | 12% | 98% |  |
-| 11.5–12.5% | 20% | 86% |  |
-| 12.5–13.5% | 25% | 66% | Median |
-| 13.5–14.5% | 30% | 40% |  |
-| 14.5–15.5% | 9% | 10% |  |
-| 15.5–16.5% | 0.8% | 0.8% |  |
-| 16.5–17.5% | 0% | 0% |  |
+| 9.5–10.5% | 0.1% | 100% |  |
+| 10.5–11.5% | 3% | 99.9% |  |
+| 11.5–12.5% | 16% | 97% |  |
+| 12.5–13.5% | 23% | 81% |  |
+| 13.5–14.5% | 29% | 58% | Median |
+| 14.5–15.5% | 23% | 28% |  |
+| 15.5–16.5% | 5% | 5% |  |
+| 16.5–17.5% | 0.3% | 0.3% |  |
+| 17.5–18.5% | 0% | 0% |  |
 
 ### ChristenUnie (EPP)
 
@@ -195,12 +197,11 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
-| 0.5–1.5% | 0.8% | 100% |  |
-| 1.5–2.5% | 36% | 99.2% |  |
-| 2.5–3.5% | 48% | 63% | Median |
-| 3.5–4.5% | 15% | 15% |  |
-| 4.5–5.5% | 0.3% | 0.3% |  |
-| 5.5–6.5% | 0% | 0% |  |
+| 0.5–1.5% | 0.9% | 100% |  |
+| 1.5–2.5% | 57% | 99.1% | Median |
+| 2.5–3.5% | 40% | 42% |  |
+| 3.5–4.5% | 2% | 2% |  |
+| 4.5–5.5% | 0% | 0% |  |
 
 ### Staatkundig Gereformeerde Partij (ECR)
 
@@ -209,10 +210,10 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
-| 0.5–1.5% | 0.4% | 100% |  |
-| 1.5–2.5% | 45% | 99.6% |  |
-| 2.5–3.5% | 53% | 54% | Median |
-| 3.5–4.5% | 0.9% | 0.9% |  |
+| 0.5–1.5% | 0% | 100% |  |
+| 1.5–2.5% | 30% | 100% |  |
+| 2.5–3.5% | 68% | 70% | Median |
+| 3.5–4.5% | 3% | 3% |  |
 | 4.5–5.5% | 0% | 0% |  |
 
 ### Volkspartij voor Vrijheid en Democratie (RE)
@@ -227,15 +228,14 @@ Only polls for which at least the sample size has been published are included in
 | 2.5–3.5% | 0% | 100% |  |
 | 3.5–4.5% | 0% | 100% |  |
 | 4.5–5.5% | 0% | 100% |  |
-| 5.5–6.5% | 0% | 100% |  |
-| 6.5–7.5% | 0% | 100% |  |
-| 7.5–8.5% | 3% | 100% |  |
-| 8.5–9.5% | 34% | 97% |  |
-| 9.5–10.5% | 42% | 62% | Median |
-| 10.5–11.5% | 17% | 20% |  |
-| 11.5–12.5% | 3% | 3% |  |
-| 12.5–13.5% | 0.2% | 0.2% |  |
-| 13.5–14.5% | 0% | 0% |  |
+| 5.5–6.5% | 0.1% | 100% |  |
+| 6.5–7.5% | 8% | 99.9% |  |
+| 7.5–8.5% | 44% | 92% | Median |
+| 8.5–9.5% | 33% | 47% |  |
+| 9.5–10.5% | 12% | 15% |  |
+| 10.5–11.5% | 2% | 3% |  |
+| 11.5–12.5% | 0.2% | 0.2% |  |
+| 12.5–13.5% | 0% | 0% |  |
 
 ### Progressief Nederland (S&D)
 
@@ -250,12 +250,12 @@ Only polls for which at least the sample size has been published are included in
 | 3.5–4.5% | 0% | 100% |  |
 | 4.5–5.5% | 0% | 100% |  |
 | 5.5–6.5% | 0% | 100% |  |
-| 6.5–7.5% | 1.0% | 100% |  |
-| 7.5–8.5% | 14% | 99.0% |  |
-| 8.5–9.5% | 34% | 85% |  |
-| 9.5–10.5% | 30% | 51% | Median |
-| 10.5–11.5% | 19% | 21% |  |
-| 11.5–12.5% | 2% | 2% |  |
+| 6.5–7.5% | 0.2% | 100% |  |
+| 7.5–8.5% | 8% | 99.8% |  |
+| 8.5–9.5% | 33% | 92% |  |
+| 9.5–10.5% | 42% | 60% | Median |
+| 10.5–11.5% | 17% | 18% |  |
+| 11.5–12.5% | 1.1% | 1.1% |  |
 | 12.5–13.5% | 0% | 0% |  |
 
 ### Forum voor Democratie (ESN)
@@ -269,14 +269,13 @@ Only polls for which at least the sample size has been published are included in
 | 1.5–2.5% | 0% | 100% |  |
 | 2.5–3.5% | 0% | 100% |  |
 | 3.5–4.5% | 0% | 100% |  |
-| 4.5–5.5% | 0.1% | 100% |  |
-| 5.5–6.5% | 7% | 99.9% |  |
-| 6.5–7.5% | 41% | 93% |  |
-| 7.5–8.5% | 29% | 51% | Median |
-| 8.5–9.5% | 16% | 22% |  |
-| 9.5–10.5% | 6% | 6% |  |
-| 10.5–11.5% | 0.6% | 0.7% |  |
-| 11.5–12.5% | 0% | 0% |  |
+| 4.5–5.5% | 0.3% | 100% |  |
+| 5.5–6.5% | 20% | 99.7% |  |
+| 6.5–7.5% | 53% | 80% | Median |
+| 7.5–8.5% | 24% | 27% |  |
+| 8.5–9.5% | 3% | 3% |  |
+| 9.5–10.5% | 0.1% | 0.1% |  |
+| 10.5–11.5% | 0% | 0% |  |
 
 ### Democraten 66 (RE)
 
@@ -291,13 +290,14 @@ Only polls for which at least the sample size has been published are included in
 | 3.5–4.5% | 0% | 100% |  |
 | 4.5–5.5% | 0% | 100% |  |
 | 5.5–6.5% | 0% | 100% |  |
-| 6.5–7.5% | 0.2% | 100% |  |
-| 7.5–8.5% | 6% | 99.8% |  |
-| 8.5–9.5% | 41% | 93% |  |
-| 9.5–10.5% | 40% | 53% | Median |
-| 10.5–11.5% | 12% | 13% |  |
-| 11.5–12.5% | 1.2% | 1.2% |  |
-| 12.5–13.5% | 0% | 0% |  |
+| 6.5–7.5% | 0% | 100% |  |
+| 7.5–8.5% | 3% | 100% |  |
+| 8.5–9.5% | 32% | 97% |  |
+| 9.5–10.5% | 42% | 65% | Median |
+| 10.5–11.5% | 20% | 23% |  |
+| 11.5–12.5% | 3% | 3% |  |
+| 12.5–13.5% | 0.1% | 0.1% |  |
+| 13.5–14.5% | 0% | 0% |  |
 
 ### Socialistische Partij (GUE/NGL)
 
@@ -307,10 +307,10 @@ Only polls for which at least the sample size has been published are included in
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 3% | 100% |  |
-| 2.5–3.5% | 64% | 97% | Median |
-| 3.5–4.5% | 33% | 34% |  |
-| 4.5–5.5% | 0.8% | 0.8% |  |
+| 1.5–2.5% | 13% | 100% |  |
+| 2.5–3.5% | 69% | 87% | Median |
+| 3.5–4.5% | 17% | 18% |  |
+| 4.5–5.5% | 0.1% | 0.1% |  |
 | 5.5–6.5% | 0% | 0% |  |
 
 ### Progressief Nederland (Greens/EFA)
@@ -326,12 +326,12 @@ Only polls for which at least the sample size has been published are included in
 | 3.5–4.5% | 0% | 100% |  |
 | 4.5–5.5% | 0% | 100% |  |
 | 5.5–6.5% | 0% | 100% |  |
-| 6.5–7.5% | 1.0% | 100% |  |
-| 7.5–8.5% | 14% | 99.0% |  |
-| 8.5–9.5% | 34% | 85% |  |
-| 9.5–10.5% | 30% | 51% | Median |
-| 10.5–11.5% | 19% | 21% |  |
-| 11.5–12.5% | 2% | 2% |  |
+| 6.5–7.5% | 0.2% | 100% |  |
+| 7.5–8.5% | 8% | 99.8% |  |
+| 8.5–9.5% | 33% | 92% |  |
+| 9.5–10.5% | 42% | 60% | Median |
+| 10.5–11.5% | 17% | 18% |  |
+| 11.5–12.5% | 1.1% | 1.1% |  |
 | 12.5–13.5% | 0% | 0% |  |
 
 ### Volt Europa (Greens/EFA)
@@ -341,10 +341,10 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
-| 0.5–1.5% | 4% | 100% |  |
-| 1.5–2.5% | 47% | 96% |  |
-| 2.5–3.5% | 47% | 49% | Median |
-| 3.5–4.5% | 3% | 3% |  |
+| 0.5–1.5% | 3% | 100% |  |
+| 1.5–2.5% | 58% | 97% | Median |
+| 2.5–3.5% | 39% | 39% |  |
+| 3.5–4.5% | 0.2% | 0.2% |  |
 | 4.5–5.5% | 0% | 0% |  |
 
 ### Christen-Democratisch Appèl (EPP)
@@ -359,13 +359,13 @@ Only polls for which at least the sample size has been published are included in
 | 2.5–3.5% | 0% | 100% |  |
 | 3.5–4.5% | 0% | 100% |  |
 | 4.5–5.5% | 0% | 100% |  |
-| 5.5–6.5% | 0.1% | 100% |  |
-| 6.5–7.5% | 9% | 99.9% |  |
-| 7.5–8.5% | 45% | 91% | Median |
-| 8.5–9.5% | 31% | 46% |  |
-| 9.5–10.5% | 12% | 15% |  |
-| 10.5–11.5% | 3% | 3% |  |
-| 11.5–12.5% | 0.2% | 0.2% |  |
+| 5.5–6.5% | 0% | 100% |  |
+| 6.5–7.5% | 0.7% | 100% |  |
+| 7.5–8.5% | 20% | 99.3% |  |
+| 8.5–9.5% | 48% | 79% | Median |
+| 9.5–10.5% | 26% | 31% |  |
+| 10.5–11.5% | 5% | 5% |  |
+| 11.5–12.5% | 0.3% | 0.3% |  |
 | 12.5–13.5% | 0% | 0% |  |
 
 ### De Nederlandse Alliantie (*)
@@ -374,9 +374,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 98% | 100% | Last Result, Median |
-| 0.5–1.5% | 2% | 2% |  |
-| 1.5–2.5% | 0% | 0% |  |
+| 0.0–0.5% | 100% | 100% | Last Result, Median |
+| 0.5–1.5% | 0% | 0% |  |
 
 
 ## Seats
@@ -389,24 +388,24 @@ Only polls for which at least the sample size has been published are included in
 
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| <a href="#partij-voor-de-dieren-(gue/ngl)">Partij voor de Dieren (GUE/NGL)</a> | 0 | 1 | 0–1 |0–1 | 0–1 | 0–1 |
-| <a href="#socialistische-partij-(gue/ngl)">Socialistische Partij (GUE/NGL)</a> | 0 | 1 | 0–1 |0–1 | 0–1 | 0–1 |
+| <a href="#partij-voor-de-dieren-(gue/ngl)">Partij voor de Dieren (GUE/NGL)</a> | 0 | 0 | 0–1 |0–1 | 0–1 | 0–1 |
+| <a href="#socialistische-partij-(gue/ngl)">Socialistische Partij (GUE/NGL)</a> | 0 | 0 | 0–1 |0–1 | 0–1 | 0–1 |
 | <a href="#groenlinks-(greens/efa)">GroenLinks (Greens/EFA)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
-| <a href="#progressief-nederland-(greens/efa)">Progressief Nederland (Greens/EFA)</a> | 0 | 4 | 3–4 |3–4 | 3–4 | 3–4 |
+| <a href="#progressief-nederland-(greens/efa)">Progressief Nederland (Greens/EFA)</a> | 0 | 4 | 4 |4 | 3–4 | 3–4 |
 | <a href="#volt-europa-(greens/efa)">Volt Europa (Greens/EFA)</a> | 0 | 0 | 0 |0 | 0 | 0–1 |
 | <a href="#partij-van-de-arbeid-(s&d)">Partij van de Arbeid (S&D)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
-| <a href="#progressief-nederland-(s&d)">Progressief Nederland (S&D)</a> | 0 | 4 | 3–4 |3–4 | 3–4 | 2–4 |
-| <a href="#democraten-66-(re)">Democraten 66 (RE)</a> | 0 | 3 | 3–4 |3–4 | 3–4 | 3–4 |
-| <a href="#volkspartij-voor-vrijheid-en-democratie-(re)">Volkspartij voor Vrijheid en Democratie (RE)</a> | 0 | 3 | 3–4 |3–4 | 3–5 | 3–5 |
-| <a href="#christen-democratisch-appèl-(epp)">Christen-Democratisch Appèl (EPP)</a> | 0 | 3 | 3 |3–4 | 3–4 | 2–4 |
-| <a href="#christenunie-(epp)">ChristenUnie (EPP)</a> | 0 | 0 | 0–1 |0–1 | 0–1 | 0–1 |
-| <a href="#50plus-(epp)">50Plus (EPP)</a> | 0 | 1 | 0–1 |0–2 | 0–2 | 0–2 |
+| <a href="#progressief-nederland-(s&d)">Progressief Nederland (S&D)</a> | 0 | 3 | 3–4 |3–4 | 3–4 | 3–4 |
+| <a href="#democraten-66-(re)">Democraten 66 (RE)</a> | 0 | 4 | 3–4 |3–4 | 3–4 | 3–4 |
+| <a href="#volkspartij-voor-vrijheid-en-democratie-(re)">Volkspartij voor Vrijheid en Democratie (RE)</a> | 0 | 3 | 2–4 |2–4 | 2–4 | 2–4 |
+| <a href="#christen-democratisch-appèl-(epp)">Christen-Democratisch Appèl (EPP)</a> | 0 | 3 | 3 |3 | 3–4 | 3–4 |
+| <a href="#christenunie-(epp)">ChristenUnie (EPP)</a> | 0 | 0 | 0 |0 | 0–1 | 0–1 |
+| <a href="#50plus-(epp)">50Plus (EPP)</a> | 0 | 1 | 1 |1 | 0–2 | 0–2 |
 | <a href="#boerburgerbeweging-(epp)">BoerBurgerBeweging (EPP)</a> | 0 | 0 | 0 |0 | 0 | 0 |
 | <a href="#nieuw-sociaal-contract-(epp)">Nieuw Sociaal Contract (EPP)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
-| <a href="#staatkundig-gereformeerde-partij-(ecr)">Staatkundig Gereformeerde Partij (ECR)</a> | 0 | 0 | 0 |0 | 0–1 | 0–1 |
-| <a href="#juiste-antwoord-2021-(ecr)">Juiste Antwoord 2021 (ECR)</a> | 0 | 4 | 3–5 |3–5 | 3–5 | 3–5 |
-| <a href="#partij-voor-de-vrijheid-(pfe)">Partij voor de Vrijheid (PfE)</a> | 0 | 5 | 4–5 |4–5 | 4–6 | 4–6 |
-| <a href="#forum-voor-democratie-(esn)">Forum voor Democratie (ESN)</a> | 0 | 2 | 2–4 |2–4 | 2–4 | 2–4 |
+| <a href="#staatkundig-gereformeerde-partij-(ecr)">Staatkundig Gereformeerde Partij (ECR)</a> | 0 | 0 | 0–1 |0–1 | 0–1 | 0–1 |
+| <a href="#juiste-antwoord-2021-(ecr)">Juiste Antwoord 2021 (ECR)</a> | 0 | 4 | 4–6 |4–6 | 4–6 | 3–6 |
+| <a href="#partij-voor-de-vrijheid-(pfe)">Partij voor de Vrijheid (PfE)</a> | 0 | 5 | 5 |5 | 4–5 | 4–6 |
+| <a href="#forum-voor-democratie-(esn)">Forum voor Democratie (ESN)</a> | 0 | 2 | 2–3 |2–3 | 2–3 | 2–4 |
 | <a href="#belang-van-nederland-(*)">Belang van Nederland (*)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#bij1-(*)">Bij1 (*)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#code-oranje-(*)">Code Oranje (*)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
@@ -425,11 +424,9 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 24% | 100% | Last Result |
-| 1 | 75% | 76% | Median |
-| 2 | 0.3% | 0.4% |  |
-| 3 | 0.1% | 0.1% |  |
-| 4 | 0% | 0% |  |
+| 0 | 63% | 100% | Last Result, Median |
+| 1 | 37% | 37% |  |
+| 2 | 0% | 0% |  |
 
 ### Socialistische Partij (GUE/NGL)
 
@@ -439,8 +436,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 28% | 100% | Last Result |
-| 1 | 72% | 72% | Median |
+| 0 | 69% | 100% | Last Result, Median |
+| 1 | 31% | 31% |  |
 | 2 | 0% | 0% |  |
 
 ### GroenLinks (Greens/EFA)
@@ -459,10 +456,11 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 0.2% | 100% |  |
-| 3 | 39% | 99.8% |  |
-| 4 | 60% | 60% | Median |
-| 5 | 0% | 0% |  |
+| 2 | 0% | 100% |  |
+| 3 | 4% | 100% |  |
+| 4 | 96% | 96% | Median |
+| 5 | 0.1% | 0.1% |  |
+| 6 | 0% | 0% |  |
 
 ### Volt Europa (Greens/EFA)
 
@@ -472,8 +470,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 99.0% | 100% | Last Result, Median |
-| 1 | 1.0% | 1.0% |  |
+| 0 | 99.4% | 100% | Last Result, Median |
+| 1 | 0.6% | 0.6% |  |
 | 2 | 0% | 0% |  |
 
 ### Partij van de Arbeid (S&D)
@@ -492,10 +490,10 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 2% | 100% |  |
-| 3 | 28% | 98% |  |
-| 4 | 70% | 71% | Median |
-| 5 | 0.5% | 0.5% |  |
+| 2 | 0% | 100% |  |
+| 3 | 59% | 100% | Median |
+| 4 | 41% | 41% |  |
+| 5 | 0.1% | 0.1% |  |
 | 6 | 0% | 0% |  |
 
 ### Democraten 66 (RE)
@@ -509,9 +507,10 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 72% | 100% | Median |
-| 4 | 28% | 28% |  |
-| 5 | 0% | 0% |  |
+| 3 | 39% | 100% |  |
+| 4 | 61% | 61% | Median |
+| 5 | 0.2% | 0.2% |  |
+| 6 | 0% | 0% |  |
 
 ### Volkspartij voor Vrijheid en Democratie (RE)
 
@@ -523,10 +522,10 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 0.1% | 100% |  |
-| 3 | 52% | 99.9% | Median |
-| 4 | 45% | 48% |  |
-| 5 | 3% | 3% |  |
+| 2 | 23% | 100% |  |
+| 3 | 48% | 77% | Median |
+| 4 | 29% | 29% |  |
+| 5 | 0.1% | 0.1% |  |
 | 6 | 0% | 0% |  |
 
 ### Christen-Democratisch Appèl (EPP)
@@ -539,9 +538,9 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 0.5% | 100% |  |
-| 3 | 93% | 99.5% | Median |
-| 4 | 6% | 6% |  |
+| 2 | 0.1% | 100% |  |
+| 3 | 97% | 99.9% | Median |
+| 4 | 3% | 3% |  |
 | 5 | 0% | 0% |  |
 
 ### ChristenUnie (EPP)
@@ -552,8 +551,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 76% | 100% | Last Result, Median |
-| 1 | 24% | 24% |  |
+| 0 | 95% | 100% | Last Result, Median |
+| 1 | 5% | 5% |  |
 | 2 | 0% | 0% |  |
 
 ### 50Plus (EPP)
@@ -564,9 +563,9 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 15% | 100% | Last Result |
-| 1 | 78% | 85% | Median |
-| 2 | 7% | 7% |  |
+| 0 | 3% | 100% | Last Result |
+| 1 | 92% | 97% | Median |
+| 2 | 5% | 5% |  |
 | 3 | 0% | 0% |  |
 
 ### BoerBurgerBeweging (EPP)
@@ -593,8 +592,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 97% | 100% | Last Result, Median |
-| 1 | 3% | 3% |  |
+| 0 | 79% | 100% | Last Result, Median |
+| 1 | 21% | 21% |  |
 | 2 | 0% | 0% |  |
 
 ### Juiste Antwoord 2021 (ECR)
@@ -608,10 +607,11 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 15% | 100% |  |
-| 4 | 61% | 85% | Median |
-| 5 | 24% | 24% |  |
-| 6 | 0% | 0% |  |
+| 3 | 0.5% | 100% |  |
+| 4 | 65% | 99.5% | Median |
+| 5 | 7% | 34% |  |
+| 6 | 27% | 27% |  |
+| 7 | 0% | 0% |  |
 
 ### Partij voor de Vrijheid (PfE)
 
@@ -624,10 +624,10 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 0.1% | 100% |  |
-| 4 | 46% | 99.9% |  |
-| 5 | 51% | 54% | Median |
-| 6 | 3% | 3% |  |
+| 3 | 0% | 100% |  |
+| 4 | 3% | 100% |  |
+| 5 | 96% | 97% | Median |
+| 6 | 2% | 2% |  |
 | 7 | 0% | 0% |  |
 
 ### Forum voor Democratie (ESN)
@@ -640,9 +640,9 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 58% | 100% | Median |
-| 3 | 31% | 42% |  |
-| 4 | 11% | 11% |  |
+| 2 | 63% | 100% | Median |
+| 3 | 36% | 37% |  |
+| 4 | 0.7% | 0.7% |  |
 | 5 | 0% | 0% |  |
 
 ### Belang van Nederland (*)
@@ -681,7 +681,9 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 100% | 100% | Last Result, Median |
+| 0 | 99.9% | 100% | Last Result, Median |
+| 1 | 0.1% | 0.1% |  |
+| 2 | 0% | 0% |  |
 
 ### Partij voor de Toekomst (*)
 
@@ -716,14 +718,14 @@ Only polls for which at least the sample size has been published are included in
 
 | Coalition | Last Result | Median | Majority? | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:---------:|:-----------:|:------:|:---------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Democraten 66 (RE) – Volkspartij voor Vrijheid en Democratie (RE) | 0 | 7 | 0% | 6–8 | 6–8 | 6–8 | 6–8 |
-| 50Plus (EPP) – BoerBurgerBeweging (EPP) – Christen-Democratisch Appèl (EPP) – ChristenUnie (EPP) – Nieuw Sociaal Contract (EPP) | 0 | 4 | 0% | 4–5 | 4–6 | 4–6 | 3–6 |
-| Partij voor de Vrijheid (PfE) | 0 | 5 | 0% | 4–5 | 4–5 | 4–6 | 4–6 |
-| Juiste Antwoord 2021 (ECR) – Staatkundig Gereformeerde Partij (ECR) | 0 | 4 | 0% | 3–5 | 3–5 | 3–5 | 3–6 |
-| GroenLinks (Greens/EFA) – Progressief Nederland (Greens/EFA) – Volt Europa (Greens/EFA) | 0 | 4 | 0% | 3–4 | 3–4 | 3–4 | 3–5 |
-| Partij van de Arbeid (S&D) – Progressief Nederland (S&D) | 0 | 4 | 0% | 3–4 | 3–4 | 3–4 | 2–4 |
-| Forum voor Democratie (ESN) | 0 | 2 | 0% | 2–4 | 2–4 | 2–4 | 2–4 |
-| Partij voor de Dieren (GUE/NGL) – Socialistische Partij (GUE/NGL) | 0 | 2 | 0% | 1–2 | 0–2 | 0–2 | 0–2 |
+| Democraten 66 (RE) – Volkspartij voor Vrijheid en Democratie (RE) | 0 | 7 | 0% | 5–8 | 5–8 | 5–8 | 5–8 |
+| Juiste Antwoord 2021 (ECR) – Staatkundig Gereformeerde Partij (ECR) | 0 | 5 | 0% | 4–6 | 4–6 | 4–6 | 4–6 |
+| 50Plus (EPP) – BoerBurgerBeweging (EPP) – Christen-Democratisch Appèl (EPP) – ChristenUnie (EPP) – Nieuw Sociaal Contract (EPP) | 0 | 4 | 0% | 4 | 4–5 | 4–5 | 3–6 |
+| Partij voor de Vrijheid (PfE) | 0 | 5 | 0% | 5 | 5 | 4–5 | 4–6 |
+| GroenLinks (Greens/EFA) – Progressief Nederland (Greens/EFA) – Volt Europa (Greens/EFA) | 0 | 4 | 0% | 4 | 4 | 3–4 | 3–5 |
+| Partij van de Arbeid (S&D) – Progressief Nederland (S&D) | 0 | 3 | 0% | 3–4 | 3–4 | 3–4 | 3–4 |
+| Forum voor Democratie (ESN) | 0 | 2 | 0% | 2–3 | 2–3 | 2–3 | 2–4 |
+| Partij voor de Dieren (GUE/NGL) – Socialistische Partij (GUE/NGL) | 0 | 0 | 0% | 0–2 | 0–2 | 0–2 | 0–2 |
 | Belang van Nederland (*) – Bij1 (*) – Code Oranje (*) – DENK (*) – De Nederlandse Alliantie (*) – Partij voor de Toekomst (*) – Piratenpartij (*) – Project 2029 (*) – Splinter (*) | 0 | 0 | 0% | 0 | 0 | 0 | 0 |
 
 ### Democraten 66 (RE) – Volkspartij voor Vrijheid en Democratie (RE)
@@ -737,11 +739,26 @@ Only polls for which at least the sample size has been published are included in
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
-| 5 | 0% | 100% |  |
-| 6 | 43% | 100% | Median |
-| 7 | 35% | 57% |  |
-| 8 | 22% | 22% |  |
+| 5 | 23% | 100% |  |
+| 6 | 14% | 77% |  |
+| 7 | 37% | 63% | Median |
+| 8 | 26% | 26% |  |
 | 9 | 0% | 0% |  |
+
+### Juiste Antwoord 2021 (ECR) – Staatkundig Gereformeerde Partij (ECR)
+
+![Graph with seats probability mass function not yet produced](average-coalitions-seats-pmf-ja21–sgp.png "Seats Probability Mass Function")
+
+| Number of Seats | Probability | Accumulated | Special Marks |
+|:---------------:|:-----------:|:-----------:|:-------------:|
+| 0 | 0% | 100% | Last Result |
+| 1 | 0% | 100% |  |
+| 2 | 0% | 100% |  |
+| 3 | 0.3% | 100% |  |
+| 4 | 45% | 99.7% | Median |
+| 5 | 27% | 54% |  |
+| 6 | 28% | 28% |  |
+| 7 | 0% | 0% |  |
 
 ### 50Plus (EPP) – BoerBurgerBeweging (EPP) – Christen-Democratisch Appèl (EPP) – ChristenUnie (EPP) – Nieuw Sociaal Contract (EPP)
 
@@ -752,11 +769,11 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 2% | 100% |  |
-| 4 | 81% | 98% | Median |
-| 5 | 13% | 18% |  |
-| 6 | 5% | 5% |  |
-| 7 | 0.1% | 0.1% |  |
+| 3 | 0.8% | 100% |  |
+| 4 | 92% | 99.2% | Median |
+| 5 | 5% | 7% |  |
+| 6 | 2% | 2% |  |
+| 7 | 0.2% | 0.2% |  |
 | 8 | 0% | 0% |  |
 
 ### Partij voor de Vrijheid (PfE)
@@ -768,25 +785,10 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 0.1% | 100% |  |
-| 4 | 46% | 99.9% |  |
-| 5 | 51% | 54% | Median |
-| 6 | 3% | 3% |  |
-| 7 | 0% | 0% |  |
-
-### Juiste Antwoord 2021 (ECR) – Staatkundig Gereformeerde Partij (ECR)
-
-![Graph with seats probability mass function not yet produced](average-coalitions-seats-pmf-ja21–sgp.png "Seats Probability Mass Function")
-
-| Number of Seats | Probability | Accumulated | Special Marks |
-|:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 0% | 100% | Last Result |
-| 1 | 0% | 100% |  |
-| 2 | 0% | 100% |  |
-| 3 | 15% | 100% |  |
-| 4 | 60% | 85% | Median |
-| 5 | 24% | 25% |  |
-| 6 | 1.4% | 1.4% |  |
+| 3 | 0% | 100% |  |
+| 4 | 3% | 100% |  |
+| 5 | 96% | 97% | Median |
+| 6 | 2% | 2% |  |
 | 7 | 0% | 0% |  |
 
 ### GroenLinks (Greens/EFA) – Progressief Nederland (Greens/EFA) – Volt Europa (Greens/EFA)
@@ -797,10 +799,10 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 0.2% | 100% |  |
-| 3 | 39% | 99.8% |  |
-| 4 | 60% | 61% | Median |
-| 5 | 0.6% | 0.6% |  |
+| 2 | 0% | 100% |  |
+| 3 | 4% | 100% |  |
+| 4 | 95% | 96% | Median |
+| 5 | 0.5% | 0.5% |  |
 | 6 | 0% | 0% |  |
 
 ### Partij van de Arbeid (S&D) – Progressief Nederland (S&D)
@@ -811,10 +813,10 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 2% | 100% |  |
-| 3 | 28% | 98% |  |
-| 4 | 70% | 71% | Median |
-| 5 | 0.5% | 0.5% |  |
+| 2 | 0% | 100% |  |
+| 3 | 59% | 100% | Median |
+| 4 | 41% | 41% |  |
+| 5 | 0.1% | 0.1% |  |
 | 6 | 0% | 0% |  |
 
 ### Forum voor Democratie (ESN)
@@ -825,9 +827,9 @@ Only polls for which at least the sample size has been published are included in
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 58% | 100% | Median |
-| 3 | 31% | 42% |  |
-| 4 | 11% | 11% |  |
+| 2 | 63% | 100% | Median |
+| 3 | 36% | 37% |  |
+| 4 | 0.7% | 0.7% |  |
 | 5 | 0% | 0% |  |
 
 ### Partij voor de Dieren (GUE/NGL) – Socialistische Partij (GUE/NGL)
@@ -836,11 +838,10 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 5% | 100% | Last Result |
-| 1 | 42% | 95% |  |
-| 2 | 53% | 53% | Median |
-| 3 | 0.3% | 0.3% |  |
-| 4 | 0% | 0% |  |
+| 0 | 60% | 100% | Last Result, Median |
+| 1 | 11% | 40% |  |
+| 2 | 29% | 29% |  |
+| 3 | 0% | 0% |  |
 
 ### Belang van Nederland (*) – Bij1 (*) – Code Oranje (*) – DENK (*) – De Nederlandse Alliantie (*) – Partij voor de Toekomst (*) – Piratenpartij (*) – Project 2029 (*) – Splinter (*)
 
@@ -848,7 +849,9 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 100% | 100% | Last Result, Median |
+| 0 | 99.9% | 100% | Last Result, Median |
+| 1 | 0.1% | 0.1% |  |
+| 2 | 0% | 0% |  |
 
 
 ## Technical Information
@@ -856,4 +859,4 @@ Only polls for which at least the sample size has been published are included in
 + **Number of polls included in this average:** 3
 + **Lowest number of simulations done in a poll included in this average:** 2,097,152
 + **Total number of simulations done in the polls included in this average:** 6,291,456
-+ **Error estimate:** 3.41%
++ **Error estimate:** 2.88%
