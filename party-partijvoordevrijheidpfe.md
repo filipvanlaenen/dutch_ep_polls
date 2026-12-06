@@ -11,6 +11,7 @@ Last result: **0.0%** (General Election of 6 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 13.9% | 12.1–15.2% | 11.7–15.5% | 11.4–15.8% | 10.9–16.4% |
+| [30 November 2026](2026-11-30-Peilnl.html) | Peil.nl | 14.6% | 13.8–15.5% | 13.6–15.7% | 13.4–16.0% | 13.0–16.4% |
 | [20–23 November 2026](2026-11-23-Verian.html) | Verian <br> EenVandaag | 14.0% | 12.8–15.3% | 12.5–15.7% | 12.2–16.0% | 11.6–16.6% |
 | [17–18 November 2026](2026-11-18-Peilnl.html) | Peil.nl | 14.6% | 13.8–15.5% | 13.6–15.7% | 13.4–16.0% | 13.0–16.4% |
 | [17–18 November 2026](2026-11-18-IpsosIO.html) | Ipsos I&O <br> Café Kockelmann | 12.5% | 11.6–13.5% | 11.3–13.8% | 11.1–14.1% | 10.6–14.6% |
@@ -163,7 +164,8 @@ Last result: **0** seats (General Election of 6 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 5 | 5 | 5 | 4–5 | 4–6 |
+| N/A | [Poll Average](average.html) | 5 | 5 | 5 | 4–6 | 4–6 |
+| [30 November 2026](2026-11-30-Peilnl.html) | Peil.nl | 5 | 5 | 5–6 | 5–6 | 5–6 |
 | [20–23 November 2026](2026-11-23-Verian.html) | Verian <br> EenVandaag | 5 | 5 | 5 | 5–6 | 4–6 |
 | [17–18 November 2026](2026-11-18-Peilnl.html) | Peil.nl | 5 | 5 | 5 | 5 | 5–6 |
 | [17–18 November 2026](2026-11-18-IpsosIO.html) | Ipsos I&O <br> Café Kockelmann | 5 | 5 | 4–5 | 4–5 | 4–5 |
@@ -294,8 +296,8 @@ The following table shows the probability mass function per seat for the [poll a
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 3% | 100% |  |
-| 5 | 96% | 97% | Median |
-| 6 | 2% | 2% |  |
+| 5 | 94% | 97% | Median |
+| 6 | 3% | 3% |  |
 | 7 | 0% | 0% |  |
 
 
