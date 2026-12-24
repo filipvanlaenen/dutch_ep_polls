@@ -805,5 +805,5 @@ Only polls for which at least the sample size has been published are included in
 
 + **Number of polls included in this average:** 3
 + **Lowest number of simulations done in a poll included in this average:** 0
-+ **Total number of simulations done in the polls included in this average:** 65,536
-+ **Error estimate:** 1.36%
++ **Total number of simulations done in the polls included in this average:** 2,097,152
++ **Error estimate:** 2.62%
