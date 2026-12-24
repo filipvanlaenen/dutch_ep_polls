@@ -8,7 +8,7 @@
     <title>All Registered Polls for the European Parliament</title>
     <link>https://filipvanlaenen.github.io/dutch_ep_polls</link>
     <description>All Registered Polls for the European Parliament</description>
-    <pubDate>Thu, 24 Dec 2026 13:06:42 +0100</pubDate>
+    <pubDate>Thu, 24 Dec 2026 14:39:37 +0100</pubDate>
     <item>
       <title>Opinion Poll by Peil.nl, 18 December 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/dutch_ep_polls/2026-12-18-Peilnl.html#seats</link>
@@ -39,6 +39,36 @@
       <pubDate>Thu, 24 Dec 2026 13:06:42 +0100</pubDate>
       <dc:date>2026-12-24T13:06:42.12182+01:00</dc:date>
     </item>
-    <dc:date>2026-12-24T13:06:42.12182+01:00</dc:date>
+    <item>
+      <title>Opinion Poll by Ipsos I&amp;O for Café Kockelmann, 14–16 December 2026 – Seat Projections for the Parties</title>
+      <link>https://filipvanlaenen.github.io/dutch_ep_polls/2026-12-16-IpsosIO.html#seats</link>
+      <description>&lt;ul&gt;&lt;li&gt;50Plus (EPP): 0–1 seats&lt;/li&gt;&lt;li&gt;Juiste Antwoord 2021 (ECR): 3–4 seats&lt;/li&gt;&lt;li&gt;DENK (*): 0 seats&lt;/li&gt;&lt;li&gt;BoerBurgerBeweging (EPP): 0 seats&lt;/li&gt;&lt;li&gt;Partij voor de Dieren (GUE/NGL): 0–1 seats&lt;/li&gt;&lt;li&gt;VooruitCVN (*): 0–1 seats&lt;/li&gt;&lt;li&gt;Partij voor de Vrijheid (PfE): 4–5 seats&lt;/li&gt;&lt;li&gt;ChristenUnie (EPP): 0–1 seats&lt;/li&gt;&lt;li&gt;Staatkundig Gereformeerde Partij (ECR): 0 seats&lt;/li&gt;&lt;li&gt;Volkspartij voor Vrijheid en Democratie (RE): 3–4 seats&lt;/li&gt;&lt;li&gt;Progressief Nederland (S&amp;amp;D): 3–4 seats&lt;/li&gt;&lt;li&gt;Forum voor Democratie (ESN): 2 seats&lt;/li&gt;&lt;li&gt;Democraten 66 (RE): 4 seats&lt;/li&gt;&lt;li&gt;Socialistische Partij (GUE/NGL): 0–1 seats&lt;/li&gt;&lt;li&gt;Progressief Nederland (Greens/EFA): 3–4 seats&lt;/li&gt;&lt;li&gt;Volt Europa (Greens/EFA): 0 seats&lt;/li&gt;&lt;li&gt;Christen-Democratisch Appèl (EPP): 2–3 seats&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/dutch_ep_polls/2026-12-16-IpsosIO-seats.png"
+        length="505528"
+        type="image/png"/>
+      <pubDate>Thu, 24 Dec 2026 14:39:37 +0100</pubDate>
+      <dc:date>2026-12-24T14:39:37.187011+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Ipsos I&amp;O for Café Kockelmann, 14–16 December 2026 – Seat Projections for a Selection of Coalitions</title>
+      <link>https://filipvanlaenen.github.io/dutch_ep_polls/2026-12-16-IpsosIO.html#coalitions</link>
+      <description>TBD</description>
+      <enclosure url="https://filipvanlaenen.github.io/dutch_ep_polls/2026-12-16-IpsosIO-coalitions-seats.png"
+        length="273524"
+        type="image/png"/>
+      <pubDate>Thu, 24 Dec 2026 14:39:37 +0100</pubDate>
+      <dc:date>2026-12-24T14:39:37.187011+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Ipsos I&amp;O for Café Kockelmann, 14–16 December 2026 – Voting Intentions</title>
+      <link>https://filipvanlaenen.github.io/dutch_ep_polls/2026-12-16-IpsosIO.html</link>
+      <description>&lt;ul&gt;&lt;li&gt;50Plus (EPP): 2.7–4.3%&lt;/li&gt;&lt;li&gt;Juiste Antwoord 2021 (ECR): 9.2–11.8%&lt;/li&gt;&lt;li&gt;DENK (*): 1.1–2.2%&lt;/li&gt;&lt;li&gt;BoerBurgerBeweging (EPP): 0.9–1.9%&lt;/li&gt;&lt;li&gt;Partij voor de Dieren (GUE/NGL): 2.6–4.2%&lt;/li&gt;&lt;li&gt;VooruitCVN (*): 3.1–4.7%&lt;/li&gt;&lt;li&gt;Partij voor de Vrijheid (PfE): 10.8–13.7%&lt;/li&gt;&lt;li&gt;ChristenUnie (EPP): 2.5–4.0%&lt;/li&gt;&lt;li&gt;Staatkundig Gereformeerde Partij (ECR): 1.9–3.3%&lt;/li&gt;&lt;li&gt;Volkspartij voor Vrijheid en Democratie (RE): 8.1–10.6%&lt;/li&gt;&lt;li&gt;Progressief Nederland (S&amp;amp;D): 7.7–10.2%&lt;/li&gt;&lt;li&gt;Forum voor Democratie (ESN): 5.3–7.4%&lt;/li&gt;&lt;li&gt;Democraten 66 (RE): 8.9–11.5%&lt;/li&gt;&lt;li&gt;Socialistische Partij (GUE/NGL): 2.4–3.9%&lt;/li&gt;&lt;li&gt;Progressief Nederland (Greens/EFA): 7.7–10.2%&lt;/li&gt;&lt;li&gt;Volt Europa (Greens/EFA): 1.6–2.8%&lt;/li&gt;&lt;li&gt;Christen-Democratisch Appèl (EPP): 7.1–9.4%&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/dutch_ep_polls/2026-12-16-IpsosIO.png"
+        length="550492"
+        type="image/png"/>
+      <pubDate>Thu, 24 Dec 2026 14:39:37 +0100</pubDate>
+      <dc:date>2026-12-24T14:39:37.187011+01:00</dc:date>
+    </item>
+    <dc:date>2026-12-24T14:39:37.187011+01:00</dc:date>
   </channel>
 </rss>
