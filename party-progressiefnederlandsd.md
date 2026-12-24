@@ -10,9 +10,9 @@ Last result: **0.0%** (General Election of 6 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 10.3% | 9.6–11.0% | 9.4–11.3% | 9.3–11.4% | 8.9–11.8% |
+| N/A | [Poll Average](average.html) | 9.7% | 8.4–10.8% | 8.1–11.0% | 7.9–11.3% | 7.5–11.7% |
 | [18 December 2026](2026-12-18-Peilnl.html) | Peil.nl | 10.3% | 9.6–11.1% | 9.4–11.3% | 9.3–11.4% | 8.9–11.8% |
-| [14–16 December 2026](2026-12-16-IpsosIO.html) | Ipsos I&O <br> Café Kockelmann | 8.9% | N/A | N/A | N/A | N/A |
+| [14–16 December 2026](2026-12-16-IpsosIO.html) | Ipsos I&O <br> Café Kockelmann | 8.9% | 8.1–9.7% | 7.9–10.0% | 7.7–10.2% | 7.4–10.6% |
 | [30 November 2026](2026-11-30-Peilnl.html) | Peil.nl | 10.0% | N/A | N/A | N/A | N/A |
 | [20–23 November 2026](2026-11-23-Verian.html) | Verian <br> EenVandaag | 9.4% | N/A | N/A | N/A | N/A |
 | [17–18 November 2026](2026-11-18-Peilnl.html) | Peil.nl | 10.3% | N/A | N/A | N/A | N/A |
@@ -144,12 +144,12 @@ The following table shows the probability mass function per percentage block of 
 | 3.5–4.5% | 0% | 100% |  |
 | 4.5–5.5% | 0% | 100% |  |
 | 5.5–6.5% | 0% | 100% |  |
-| 6.5–7.5% | 0% | 100% |  |
-| 7.5–8.5% | 0% | 100% |  |
-| 8.5–9.5% | 8% | 100% |  |
-| 9.5–10.5% | 58% | 92% | Median |
-| 10.5–11.5% | 32% | 34% |  |
-| 11.5–12.5% | 2% | 2% |  |
+| 6.5–7.5% | 0.6% | 100% |  |
+| 7.5–8.5% | 14% | 99.4% |  |
+| 8.5–9.5% | 32% | 85% |  |
+| 9.5–10.5% | 36% | 53% | Median |
+| 10.5–11.5% | 17% | 17% |  |
+| 11.5–12.5% | 0.8% | 0.8% |  |
 | 12.5–13.5% | 0% | 0% |  |
 
 
@@ -161,9 +161,9 @@ Last result: **0** seats (General Election of 6 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 4 | 4 | 4 | 4 | 4 |
+| N/A | [Poll Average](average.html) | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
 | [18 December 2026](2026-12-18-Peilnl.html) | Peil.nl | 4 | 4 | 4 | 4 | 4 |
-| [14–16 December 2026](2026-12-16-IpsosIO.html) | Ipsos I&O <br> Café Kockelmann |  |  |  |  |  |
+| [14–16 December 2026](2026-12-16-IpsosIO.html) | Ipsos I&O <br> Café Kockelmann | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
 | [30 November 2026](2026-11-30-Peilnl.html) | Peil.nl |  |  |  |  |  |
 | [20–23 November 2026](2026-11-23-Verian.html) | Verian <br> EenVandaag |  |  |  |  |  |
 | [17–18 November 2026](2026-11-18-Peilnl.html) | Peil.nl |  |  |  |  |  |
@@ -292,8 +292,9 @@ The following table shows the probability mass function per seat for the [poll a
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 0% | 100% |  |
-| 3 | 0% | 100% |  |
-| 4 | 100% | 100% | Median |
+| 2 | 0.1% | 100% |  |
+| 3 | 12% | 99.9% |  |
+| 4 | 88% | 88% | Median |
+| 5 | 0% | 0% |  |
 
 
