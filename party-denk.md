@@ -158,7 +158,7 @@ Last result: **0** seats (General Election of 6 June 2024)
 | [30 November 2026](2026-11-30-Peilnl.html) | Peil.nl | 0 | 0 | 0 | 0 | 0 |
 | [20–23 November 2026](2026-11-23-Verian.html) | Verian <br> EenVandaag | 0 | 0 | 0 | 0 | 0 |
 | [17–18 November 2026](2026-11-18-Peilnl.html) | Peil.nl |  |  |  |  |  |
-| [17–18 November 2026](2026-11-18-IpsosIO.html) | Ipsos I&O <br> Café Kockelmann | 0 | 0 | 0 | 0–1 | 0–1 |
+| [17–18 November 2026](2026-11-18-IpsosIO.html) | Ipsos I&O <br> Café Kockelmann | 0 | 0 | 0 | 0 | 0 |
 | [13 November 2026](2026-11-13-Peilnl.html) | Peil.nl |  |  |  |  |  |
 | [6 November 2026](2026-11-06-Peilnl.html) | Peil.nl |  |  |  |  |  |
 | [23–26 October 2026](2026-10-26-Verian.html) | Verian <br> EenVandaag |  |  |  |  |  |
